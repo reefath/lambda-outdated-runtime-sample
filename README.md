@@ -18,7 +18,7 @@ The configuration packages `handler.py` and deliberately sets `runtime = "python
 
 ## Test cases for the AWS Health lifecycle TD
 
-Deployed to test account 539575856470 (us-east-1) by `.github/workflows/deploy.yml` on every push to `main`.
+Deployed to test account by `.github/workflows/deploy.yml` on every push to `main`.
 "Expected" is what the TD (rev 2) should do today, based on `aws-health-td-known-issues.md`.
 
 | # | Resource | Runtime / version | How it is set | Fix TD | Expected TD result |
